@@ -23,7 +23,7 @@
     "md-to-pdf": "^5.2.5",
     "rulesync": "^43.11.0",
     "simple-icons": "^16.38.1",
-    "textlint": "^15.8.0",
+    "textlint": "^16.1.2",
     "textlint-rule-prh": "^6.1.1"
   },
   "trustedDependencies": ["puppeteer", "lefthook"]

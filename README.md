@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/e583588d-0f23-475c-a49a-fe53c9bf16ea
   - ファネル分析で改善点を見つけて A/B テストで効果を検証する改善サイクルの運用
 - **技術発信・OSS 開発**
   - AI 活用やプロダクト開発の知見を [Zenn](https://zenn.dev/ikuraikura) と [ZENSHIN の技術ブログ](https://tech.zenshin-inc.co.jp/)で発信
-  - [ai-chat-md-export](https://github.com/sugurutakahashi-1234/ai-chat-md-export) など TypeScript 製 CLI ツール 4 本を npm / Homebrew で配布
+  - [ai-chat-md-export](https://github.com/sugurutakahashi-1234/ai-chat-md-export) など TypeScript 製 CLI ツール 5 本を npm で配布（ai-chat-md-export は Homebrew でも配布）
 
 ## 3. 職務経歴
 
@@ -859,3 +859,4 @@ https://github.com/user-attachments/assets/e583588d-0f23-475c-a49a-fe53c9bf16ea
 - [mermaid-markdown-wrap](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap)（Mermaid 図の Markdown コードブロック化）
 - [issue-linker](https://github.com/sugurutakahashi-1234/issue-linker)（GitHub Issue 参照の検証）
 - [readme-i18n-sentinel](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel)（README 翻訳の構造検証）
+- [timetree-to-ics](https://github.com/sugurutakahashi-1234/timetree-to-ics)（TimeTree の公開カレンダーの .ics 変換）

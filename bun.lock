@@ -9,7 +9,7 @@
         "budoux": "^0.9.3",
         "lefthook": "^2.2.4",
         "linkedom": "^0.18.15",
-        "lucide-static": "^1.77.0",
+        "lucide-static": "^1.87.0",
         "marked": "^18.3.0",
         "md-to-pdf": "^5.2.5",
         "rulesync": "^43.16.0",
@@ -492,7 +492,7 @@
 
     "lru-cache": ["lru-cache@11.5.3", "", {}, "sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg=="],
 
-    "lucide-static": ["lucide-static@1.77.0", "", {}, "sha512-v+BzpQrjlwDRWPDzzAu5IFhOkI6jVKb91fsjw1ZSS7Tsb2YvRX5olRN0DXGW99LF2wV4fycuTf5aPOMC62ZW0g=="],
+    "lucide-static": ["lucide-static@1.87.0", "", {}, "sha512-PqBn/aXv1MQLE18HqRO9iBzaH7nehke0Yu9B1Js/PFv0penav2j7LcyHr7lf30ssB1cNjW13OkuYmFfOwYGj+g=="],
 
     "marked": ["marked@18.3.0", "", { "bin": { "marked": "bin/marked.js" } }, "sha512-ed8zmPXlBb3UfGXN5iHMQyMhFpdqLgoV5umUXx/Q1R+FW3q8VpqpyoKUwlENL9appo2UMvNLURDVaT3AMOryGA=="],
 

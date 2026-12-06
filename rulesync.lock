@@ -3,8 +3,8 @@
   "sources": {
     "heygen-com/hyperframes": {
       "requestedRef": "main",
-      "resolvedRef": "f5b57c46a5a8514ab4d3a26066c535a6865afd0e",
-      "resolvedAt": "2026-12-05T20:06:07.691Z",
+      "resolvedRef": "f00fff5892cc5d1300bf408f2ebaa037bd419956",
+      "resolvedAt": "2026-12-06T20:05:46.593Z",
       "skills": {
         "hyperframes-cli": {
           "integrity": "sha256-d360849bb3ab70b08e8e2283d7b86fac02c0b081654ea14661db4b5c4a7be1d2"
@@ -13,10 +13,10 @@
           "integrity": "sha256-ef5e24081ab0f3ce131b779d174edc1589ed66172bd3f009ca8939d1674a9366"
         },
         "hyperframes": {
-          "integrity": "sha256-967750c12f4780abe5bc25073749032c847c9881d9c23192367c8e3b12de2a59"
+          "integrity": "sha256-aea9cc7efa501b5789369a300a185085ef9d7ebf1fd79f8bd693861b60fc32f1"
         },
         "media-use": {
-          "integrity": "sha256-f46fb9293cd1de2b4a0c6e450f90ecfb9e8da9d6355c82e525afd99cb0549dfc"
+          "integrity": "sha256-2212b0561e6d47bf4e1843576b1b2fafdd9f34c28134fcbe64b22809b336f596"
         }
       },
       "skillSelection": [

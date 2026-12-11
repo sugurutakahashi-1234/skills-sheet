@@ -1,5 +1,5 @@
 // 取り込むのは、元から公開されている外部のスキルだけにする。このリポジトリは公開なので、自分の共有ルール・スキル（ai-rules）は取り込まず、
-// 手元のグローバルの設定に任せる（decision-page・motion-video・skill-layering と、言語・git のルール）。写しをコミットすると公開されるため。
+// video-motion は手元の配布元から読み、decision-page・skill-layering と言語・git のルールはグローバルの設定を使う。写しをコミットすると公開されるため。
 {
   "$schema": "https://github.com/dyoshikawa/rulesync/releases/latest/download/config-schema.json",
   // Claude Code (CLAUDE.md) と Codex (AGENTS.md) を .rulesync/ から生成する。生成物は直接編集しない。

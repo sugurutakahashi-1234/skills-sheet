@@ -3,17 +3,17 @@
   "sources": {
     "heygen-com/hyperframes": {
       "requestedRef": "main",
-      "resolvedRef": "221e7ce5fe2a79fe3d23cfb86aac122c4f796a07",
-      "resolvedAt": "2026-12-10T17:26:13.767Z",
+      "resolvedRef": "f5072610139cd315246447f49a9db3fb15b1ea2d",
+      "resolvedAt": "2026-12-11T15:00:41.518Z",
       "skills": {
         "hyperframes-cli": {
-          "integrity": "sha256-2a049efa48497808db4c51dae1890ddfaae1d4a09ae5c5380615024306fab2f9"
+          "integrity": "sha256-818b1ba7aeeb4a3c459633ede0fcac92f24643d591eb111d3fd2fb4d729e616e"
         },
         "hyperframes-registry": {
           "integrity": "sha256-c9f9f858e25af6adab058e650cd4369e6383cafeb5112631a0a393296145f157"
         },
         "hyperframes": {
-          "integrity": "sha256-58289b45f2996c4867a33d2839e85f8d08192f2feecc73d904da17847ab0e9d1"
+          "integrity": "sha256-b6107a64289c04eb7394ae2e03a227a80301a8dcb9e56c9229865bef64b93881"
         },
         "media-use": {
           "integrity": "sha256-eb90eb4574ab9a9b9beade09ca96a5341f662bd94d8293250d8ae7c334a95292"

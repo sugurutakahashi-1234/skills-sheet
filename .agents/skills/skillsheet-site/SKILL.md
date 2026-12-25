@@ -22,8 +22,8 @@ bun run build:site        # dist/index.html・index.md（展開済み Markdown�
 
 file:// で開くと PDF ビューワー（iframe）やアバター取得が動かないことがあるので、確認は `bun run dev` を使う。
 
-- pre-commit（lefthook）が README.md か `scripts/build-site.ts` の変更時に `bun run build:site` を回す。前提が崩れているとコミットが止まる
-- `dist/` はコミットしない。push すると Actions がビルドして配信する。失敗したら前の版が残る（壊れたページは出ない）
+- pre-commit（lefthook）が README.md か `scripts/build-site.ts` の変更時に `bun run build:site` を実行する。前提が崩れているとコミットが止まる
+- `dist/` はコミットしない。push すると Actions がビルドして配信する。失敗したら前のページが残る（壊れたページは出ない）
 - 見た目の確認は puppeteer（リポジトリの `node_modules` にある）で撮る。スクリプトはリポジトリ直下の `.tmp/` に置く（scratchpad からは puppeteer が解決できない）:
 
 ```ts
@@ -41,8 +41,8 @@ await browser.close();
 
 止まるもの（ビルド失敗 = コミットも失敗）:
 
-- 職務経歴の一覧行 `[No.N] 案件名（客先）` と案件詳細の `### [No.N] 案件名（客先）` は同じ文字列（リンク記法だけ見出しに無くてよい）。一覧行に対応する詳細が無い番号も失敗
-- README の案件詳細は `<details>` で畳む。`build-site.ts` は README 側の `<details>`/`</details>` トークンを読み飛ばし（Web 版は一覧行から自前で折りたたみを組む）、`dist/index.md` は `expandDetails()` を通した文字列（h1 直下の案内行は外す）。コピーボタンはこの `index.md` を取りに行く（HTML には埋め込まない。AI が HTML の URL を読んだときに本文が重複しないように）
+- 職務経歴の一覧行 `[No.N] 案件名（客先）` と案件詳細の `### [No.N] 案件名（客先）` は同じ文字列（リンク記法だけ見出しになくてよい）。一覧行に対応する詳細がない番号も失敗
+- README の案件詳細は `<details>` で畳む。`build-site.ts` は README 側の `<details>`/`</details>` トークンを読み飛ばし（Web 版は一覧行から独自に折りたたみを組む）、`dist/index.md` は `expandDetails()` を通した文字列（h1 直下の案内行は外す）。コピーボタンはこの `index.md` を取りに行く（HTML には埋め込まない。AI が HTML の URL を読んだときに本文が重複しないように）
 
 警告だけ出して普通の描画に落ちるもの（`bun run build:site` の出力に `警告:` が出る）:
 
@@ -57,7 +57,7 @@ await browser.close();
 ## 見せ方の対応表（README → Web 版）
 
 - h2 = 大節、h3 = 枠のタイトル帯（技術スタック）/ 会社（職務経歴）、`- **項目**` = 左バー付きの見出し、その子 = 字下げした箇条書き
-- 技術スタックの分野の帯（h3）には Lucide の線画を付ける（`STACK_ICONS`。見出しの先頭の語で引く）。Web 版だけで README・PDF には入れない。分野を足したら対応も足す（無いとビルドで警告）
+- 技術スタックの分野の帯（h3）には Lucide の線画を付ける（`STACK_ICONS`。見出しの先頭の語で引く）。Web 版だけで README・PDF には入れない。分野を追加したら対応も追加する（ないとビルドで警告）
 - 職務経歴の一覧行 = 折りたたみの見出し。同じ No. の案件詳細が中に入る（Web 版だけの合体。README は 2 節のまま）
 - 一覧行の子行 `**役割**（技術）: 概要` は、役割・技術・概要の 3 つに分けて表示。この形でないとビルドが止まる（書き方は `.rulesync/rules/skillsheet-wording.md` の「職務経歴の一覧行」）
 - バッククォートの名前 = チップ。対象は技術スタックの細目・案件の開発環境・職務経歴の行の技術部分だけ。それ以外の `code` は普通のインラインコード
@@ -73,7 +73,7 @@ await browser.close();
 ## 変えるときの決まりごと
 
 - 見た目の案は `decision-page` スキルで比較 HTML を出してから決める（このリポジトリの CLAUDE.md の規則）。実装後は PC 1280px・スマホ 390px・ダーク（`page.emulateMediaFeatures([{ name: "prefers-color-scheme", value: "dark" }])`）で撮って確認する
-- ファビコンは `assets/favicon.svg` が正。変えたら `bun run icons` で PNG（32px・ホーム画面用 180px）を作り直してコミットする（Pages の CI は Chromium が無く PNG を作れない）
-- 色は `:root` の CSS 変数（`--accent` `--soft` `--muted` `--line` `--tag`）だけで決まる。アクセント色は線・帯・バッジ・現在位置に使い、文字には使わない 塗りのボタンだけは `--btn`（ダークの `--accent` は線用に明るく、白文字が沈むため #1f6feb）。印刷はテーマによらずライトの値に戻す（手動ダークのまま印刷すると白い紙に明るい文字が載る）
+- ファビコンは `assets/favicon.svg` が正。変えたら `bun run icons` で PNG（32px・ホーム画面用 180px）を作り直してコミットする（Pages の CI は Chromium がなく PNG を作れない）
+- 色は `:root` の CSS 変数（`--accent` `--soft` `--muted` `--line` `--tag`）だけで決まる。アクセント色は線・帯・バッジ・現在位置に使い、文字には使わず、塗りのボタンだけは `--btn`（ダークの `--accent` は線用に明るく、白文字が沈むため #1f6feb）。印刷はテーマによらずライトの値に戻す（手動ダークのまま印刷すると白い紙に明るい文字が載る）
 - README の書き方の規則は `.rulesync/rules/skillsheet-wording.md` が正。Web 版の都合で README の表現を変えない（表示側で吸収する）
 - ユーザーが「push を控えて」と言ったセッションでは、コミットまでにして push しない（Actions が動くため）

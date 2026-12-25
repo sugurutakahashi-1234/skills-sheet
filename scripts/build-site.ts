@@ -321,9 +321,12 @@ function phraseBreaks(html: string) {
   const root = document.getElementById("root")!;
   new HTMLProcessingParser(jaModel, { separator: document.createElement("wbr"), className: "bx" }).applyToElement(root);
   // BudouX は「Terraform による」「CTO として」のように英字と空白の直後の複合助詞を割りやすいので、つなぎ直す
+  // 「か月」「とどまらず」も語の途中で割る（budoux 0.11.0 で確認）ので、同じくつなぎ直す
   // 「3 サービス」「1,000 名」の数字と単位の間では折り返さない（README の半角スペースを改行しないスペースにする）
   return root.innerHTML
     .replace(/([にと])<wbr>(?=よる|より|よっ|して|する|した|おけ|つい|とっ)/g, "$1")
+    .replace(/か<wbr>月/g, "か月")
+    .replace(/と<wbr>どまらず/g, "<wbr>とどまらず")
     .replace(/(\d) (?=[\u3040-\u30ff\u4e00-\u9fff])/g, "$1\u00a0");
 }
 

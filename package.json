@@ -15,7 +15,7 @@
   "devDependencies": {
     "@textlint-ja/textlint-rule-preset-ai-writing": "^1.7.2",
     "@types/bun": "^1.5.0",
-    "budoux": "^0.9.3",
+    "budoux": "^0.11.0",
     "lefthook": "^2.3.3",
     "linkedom": "^0.18.15",
     "lucide-static": "^1.94.0",
@@ -26,5 +26,8 @@
     "textlint": "^16.2.0",
     "textlint-rule-prh": "^6.1.1"
   },
-  "trustedDependencies": ["puppeteer", "lefthook"]
+  "trustedDependencies": ["puppeteer", "lefthook"],
+  "overrides": {
+    "domutils": "4.1.2"
+  }
 }

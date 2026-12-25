@@ -24,13 +24,13 @@ bun run pdf
 3. リポジトリローカルの `md-to-pdf`（`node_modules/.bin/`）で PDF 生成（60 秒タイムアウト + 最大 3 回リトライ）
 4. `<実行日>_高橋俊スキルシート.pdf` としてリポジトリ直下へ配置
 5. 内容の機械検証（`uv run scripts/verify-pdf.py`: 案件詳細の見出し・ページ数）
-6. 同じ命名規則の旧版を削除し、最新版 1 件だけを残す（`scripts/keep-latest-pdf.ts`）
+6. 同じ命名規則の旧版を削除し、最新版 1 件だけを残す（このスキルのフォルダの `scripts/keep-latest-pdf.ts`。他の `scripts/` はリポジトリ直下）
 
 依存は `package.json`（bun）と `pyproject.toml`（uv, `uv sync` で `.venv` 作成）で管理。ランタイムは mise.toml で指定。
 
 ## 自動実行（lefthook）
 
-`lefthook.yml` の pre-commit フックにより、**README.md をコミットすると自動で PDF が再生成されてステージされる**。手動で `bun run pdf` を呼ぶのは、README 以外のファイルを変換したいときだけでよい。
+`lefthook.yml` の pre-commit フックにより、**README.md をコミットすると自動で PDF が再生成されてステージされる**。手動で `bun run pdf` を呼ぶのは、コミットの前に README の PDF を作り直したいときだけでよい。`bun run pdf` が変換するのは README だけなので、他のファイルは下の「別ファイルを変換する場合」で変換する。
 
 ## 注意事項
 

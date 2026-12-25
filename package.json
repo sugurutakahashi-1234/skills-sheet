@@ -21,7 +21,7 @@
     "lucide-static": "^1.94.0",
     "marked": "^18.4.2",
     "md-to-pdf": "^5.2.5",
-    "rulesync": "^52.0.0",
+    "rulesync": "^55.0.0",
     "simple-icons": "^16.41.0",
     "textlint": "^16.2.0",
     "textlint-rule-prh": "^6.1.1"

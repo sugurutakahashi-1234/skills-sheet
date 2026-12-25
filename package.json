@@ -14,16 +14,16 @@
   },
   "devDependencies": {
     "@textlint-ja/textlint-rule-preset-ai-writing": "^1.7.2",
-    "@types/bun": "^1.4.5",
+    "@types/bun": "^1.5.0",
     "budoux": "^0.9.3",
-    "lefthook": "^2.3.1",
+    "lefthook": "^2.3.3",
     "linkedom": "^0.18.15",
-    "lucide-static": "^1.88.0",
-    "marked": "^18.4.0",
+    "lucide-static": "^1.94.0",
+    "marked": "^18.4.2",
     "md-to-pdf": "^5.2.5",
-    "rulesync": "^43.20.1",
-    "simple-icons": "^16.40.0",
-    "textlint": "^16.1.4",
+    "rulesync": "^52.0.0",
+    "simple-icons": "^16.41.0",
+    "textlint": "^16.2.0",
     "textlint-rule-prh": "^6.1.1"
   },
   "trustedDependencies": ["puppeteer", "lefthook"]

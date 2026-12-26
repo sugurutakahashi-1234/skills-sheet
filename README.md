@@ -156,7 +156,7 @@ https://github.com/user-attachments/assets/e583588d-0f23-475c-a49a-fe53c9bf16ea
 - **CI/CD**
   - `GitHub Actions`, `release-please`, `Wrangler`, `Renovate`
 - **テスト / 品質**
-  - `Vitest`, `Playwright`, `Storybook`, `MSW`, `@axe-core/playwright`, `oxlint`, `oxfmt`, `knip`, `dependency-cruiser`, `lefthook`, `commitlint`, `gitleaks`
+  - `Vitest`, `Playwright`, `Storybook`, `MSW`, `@axe-core/playwright`, `oxlint`, `oxfmt`, `knip`, `dependency-cruiser`, `Lefthook`, `commitlint`, `gitleaks`
 - **AI ツール（提案活動・開発）**
   - `Claude Code`, `Codex`, `Claude Design`, `v0`, `Chrome DevTools MCP`, `rulesync`
 - **分析**
@@ -643,7 +643,7 @@ https://github.com/user-attachments/assets/e583588d-0f23-475c-a49a-fe53c9bf16ea
   - 標準 SDK & API: `SwiftUI`
   - サードパーティ製 SDK: `SwiftLint`
 - **プロジェクト管理**
-  - `ZenHub`, `Trello`
+  - `Zenhub`, `Trello`
 - **デザインツール**
   - `Adobe XD`
 </details>
@@ -845,7 +845,7 @@ https://github.com/user-attachments/assets/e583588d-0f23-475c-a49a-fe53c9bf16ea
   - 未使用コード検出: `knip`, `Periphery`
   - 依存関係ルールの強制: `dependency-cruiser`
   - コミット規約の強制: `commitlint`
-  - Git フック: `lefthook`, `husky`
+  - Git フック: `Lefthook`, `husky`
   - シークレット検知: `gitleaks`
   - GitHub Actions の検査: `actionlint`, `pinact`
   - 依存更新: `Renovate`
